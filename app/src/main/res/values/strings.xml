@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Moodyo</string>
+
+    <string name="insight_favorite_title">حالت غالب</string>
+    <string name="insight_favorite_description">در این بازه بیش از هر چیز، حس %1$s را تجربه کرده‌اید.</string>
+
+    <string name="insight_streak_title">رکورد فعال</string>
+    <string name="insight_streak_description">%1$d روز پیاپی حالت را ثبت کرده‌اید!</string>
+
+    <string name="insight_empty_title">شروع کن!</string>
+    <string name="insight_empty_description">برای دیدن تحلیل‌ها، حالت‌های بیشتری ثبت کن.</string>
+
+    <string name="nav_home">خانه</string>
+    <string name="nav_statistics">آمار</string>
+    <string name="nav_add_mood">افزودن حالت</string>
+    <string name="nav_add_mood_placeholder"> </string>
+
+    <string name="delete">حذف</string>
+
+    <string name="note_optional">یادداشت (اختیاری)</string>
+    <string name="describe_how_you_feel">حست را توصیف کن\u200F...</string>
+
+    <string name="save_note">ذخیرهٔ یادداشت</string>
+    <string name="cancel">لغو</string>
+
+    <string name="today_mood">حالت امروز</string>
+    <string name="no_note_label">بدون یادداشت</string>
+    <string name="add_note_label">افزودن یادداشت</string>
+
+    <string name="save_mood_label">ثبت حال</string>
+    <string name="update_mood_label">به‌روزرسانی حال</string>
+
+    <string name="range_favorite_mood_title">حالت غالب این بازه</string>
+    <string name="range_favorite_mood_empty">هنوز حالت غالبی نداری</string>
+    <string name="mood_count_label">تعداد حالت</string>
+    <string name="active_streak_label">رکورد فعال</string>
+    <string name="best_streak_label">بهترین رکورد</string>
+    <string name="streak_days_value">%1$d\u200Cروز</string>
+
+
+    <string name="range_time_title"> :بازه‌ی زمانی</string>
+
+    <string name="metric_total_title">تعداد</string>
+    <string name="metric_favorite_title">حالت غالب</string>
+    <string name="metric_streak_title">رکورد متوالی</string>
+    <string name="metric_unknown_subtitle">نامشخص</string>
+    <string name="day">روز</string>
+
+    <string name="recent_moods">حالت‌های اخیر</string>
+
+    <string name="empty_state_title">حال امروزت رو ثبت نکردی 😊</string>
+    <string name="empty_state_subtitle">روی «افزودن حالت» بزن تا حال امروزت رو ثبت کنی</string>
+    <string name="error_generic">اوه! مشکلی پیش آمده است.</string>
+
+    <string name="statistics">آمار و تحلیل</string>
+    <string name="empty_state_statistics">هنوز داده‌ای ثبت نشده است</string>
+
+    <string name="statistics_range_last_7_days">۷ روز</string>
+    <string name="statistics_range_last_14_days">۱۴ روز</string>
+    <string name="statistics_range_last_30_days">۳۰ روز</string>
+    <string name="statistics_range_last_90_days">۹۰ روز</string>
+    <string name="statistics_range_last_365_days">۳۶۵ روز</string>
+    <string name="statistics_range_all_time">کل زمان</string>
+
+    <string name="insight_variety_title">تنوع حالت</string>
+
+    <string name="statistics_mood_distribution_title">توزیع حالت‌ها</string>
+    <string name="statistics_daily_trend_title">روند حال روزانه</string>
+
+    <string name="statistics_insights_title">بینش‌ها</string>
+
+
+    <string name="try_again">تلاش دوباره</string>
+
+
+
+
+
+
+</resources>
